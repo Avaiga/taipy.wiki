@@ -1,6 +1,6 @@
 Welcome to the Taipy wiki!
 
-## [Documentation](https://github.com/Avaiga/taipy/wiki#documentation)
+## [(https://github.com/Avaiga/taipy/wiki#documentation)](Documentation)
 
 🤓 ### [Getting Started](https://docs.taipy.io/en/latest/getting_started/): How to create your first Python web application.
 
